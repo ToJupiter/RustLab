@@ -8,3 +8,4 @@ pub mod concurrency_async;
 pub mod oop;
 pub mod pattern_matching;
 pub mod advanced_features;
+pub mod continous_revision;

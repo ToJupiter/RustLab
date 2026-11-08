@@ -10,6 +10,7 @@ mod functional_pointer;
 mod concurrency_async;
 
 use rand::Rng;
+use rust_lab::continous_revision::storage_common_practices::practice;
 use rust_lab::{advanced_features, pattern_matching};
 
 
@@ -44,5 +45,6 @@ fn main() {
     advanced_features::advanced_traits_part_one::associated_types_operator_overloading();
     advanced_features::advanced_traits_part_two::part_two();
     advanced_features::advanced_functions::advanced_functions_and_closures();
+    println!("{:?}", practice());
 }
 
